@@ -1,0 +1,10 @@
+{
+  "name": "gbp-stfiler-auto",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "GBP サンフィレール岡崎 月木自動投稿",
+  "dependencies": {
+    "google-auth-library": "^9.0.0"
+  }
+}

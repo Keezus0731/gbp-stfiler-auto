@@ -1,0 +1,16 @@
+{
+  "languageCode": "ja",
+  "account": "accounts/100251145736403740058",
+  "venues": [
+    {
+      "key": "stfiler",
+      "name": "サンフィレール岡崎",
+      "enabled": true,
+      "locationParent": "accounts/100251145736403740058/locations/12021906910369868486",
+      "cta": {
+        "top": "https://www.stfiler-okazaki.jp/?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post",
+        "fair": "https://www.stfiler-okazaki.jp/bridalfair?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post"
+      }
+    }
+  ]
+}

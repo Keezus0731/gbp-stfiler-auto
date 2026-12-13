@@ -1,0 +1,66 @@
+[
+ {
+  "id": "stf-01",
+  "type": "chapel",
+  "theme": "chapel",
+  "cta": "https://www.stfiler-okazaki.jp/ceremony.html?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post_stf-01",
+  "title": "岡崎の結婚式場｜光のオブジェと左官の壁のチャペル",
+  "body": "サンフィレール岡崎のチャペルは、緑に囲まれた独立型です。天窓から自然光が入り、祭壇の上の光のオブジェがおふたりを照らします。壁は職人による左官仕上げで、温かみのある雰囲気です。"
+ },
+ {
+  "id": "stf-02",
+  "type": "venue",
+  "theme": "venue",
+  "cta": "https://www.stfiler-okazaki.jp/space.html?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post_stf-02",
+  "title": "岡崎の結婚式場｜披露宴会場は120名と80名の2つ",
+  "body": "White Terraceはシャンデリアのある会場で、120名。Green Terraceはアンティークの木材と調度品でまとめた会場で、80名です。\nどちらにも専用のホワイエとテラスガーデンが付いています。少人数の結婚式や、ナイトウェディングもご相談ください。"
+ },
+ {
+  "id": "stf-03",
+  "type": "food",
+  "theme": "food",
+  "cta": "https://www.stfiler-okazaki.jp/cuisine.html?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post_stf-03",
+  "title": "岡崎の結婚式場｜三河の調味料を使ったフレンチ",
+  "body": "サンフィレール岡崎の料理は、三河みりんや八丁味噌など、地元で親しまれている調味料と食材を使ったフレンチです。\n一皿ごとに、料理に合わせたパンもお出ししています。"
+ },
+ {
+  "id": "stf-04",
+  "type": "dress",
+  "theme": "dress",
+  "cta": "https://www.stfiler-okazaki.jp/dress.html?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post_stf-04",
+  "title": "岡崎の結婚式場｜ドレス500種類以上、和装300種類以上",
+  "body": "式場内に、ドレスショップ「Lienmersi by FOURSIS＆Co.」があります。ドレスは500種類以上、和装は300種類以上のデザインから選べます。\n式場の中で試着できるので、チャペルや会場の雰囲気と合わせて選べます。"
+ },
+ {
+  "id": "stf-05",
+  "type": "photo",
+  "theme": "photo",
+  "cta": "https://www.stfiler-okazaki.jp/photoplan.html?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post_stf-05",
+  "title": "岡崎でフォトウェディング",
+  "body": "サンフィレール岡崎のフォトウェディングは、結婚式を撮っているブライダル専門のカメラマンが撮影します。ヘアメイクも、ブライダル専用の美容師が担当します。\nチャペルや館内での撮影のほか、出張ロケーション撮影（オプション）もできます。和装のプランもあります。"
+ },
+ {
+  "id": "stf-06",
+  "type": "access",
+  "theme": "access",
+  "cta": "https://www.stfiler-okazaki.jp/access.html?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post_stf-06",
+  "title": "アクセスと駐車場｜イオンモール岡崎の近く",
+  "body": "名鉄東岡崎駅・JR岡崎駅・東名岡崎ICのどこからも、車で15分以内です（東岡崎駅から5分、岡崎駅から8分、岡崎ICから12分）。イオンモール岡崎の近くで、無料駐車場があります。\n挙式から披露宴まで当日は上下の移動がないので、ご年配の方や小さなお子様も安心してお過ごしいただけます。"
+ },
+ {
+  "id": "stf-07",
+  "type": "fair",
+  "theme": "fair",
+  "cta": "https://www.stfiler-okazaki.jp/bridalfair?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post_stf-07",
+  "title": "岡崎の結婚式場｜ブライダルフェアでできること",
+  "body": "サンフィレール岡崎のブライダルフェアでは、チャペルと2つの会場の見学、婚礼料理の試食、ドレスショップの見学、お見積りの相談を1日でできます（内容はフェアによって異なります）。\nはじめての式場見学でも大丈夫です。日程はホームページのフェア一覧からご予約いただけます。"
+ },
+ {
+  "id": "stf-08",
+  "type": "ceremony",
+  "theme": "ceremony",
+  "cta": "https://www.stfiler-okazaki.jp/ceremony.html?utm_source=google&utm_medium=organic&utm_campaign=meo&utm_content=post_stf-08",
+  "title": "岡崎の結婚式場｜教会式・人前式・和装の人前式",
+  "body": "サンフィレール岡崎のチャペルでは、教会式、オリジナルの人前式、和装での人前式ができます。\nドレスでも和装でも、同じチャペルで式を挙げられます。"
+ }
+]
