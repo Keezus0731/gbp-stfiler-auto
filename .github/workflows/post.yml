@@ -35,8 +35,8 @@ jobs:
         run: |
           git config user.name "gbp-auto-bot"
           git config user.email "actions@github.com"
-          if ! git diff --quiet history/ bank/; then
-            git add history/ bank/
+          git add history/ bank/
+          if ! git diff --cached --quiet; then
             git commit -m "chore: 投稿履歴・バンクを更新 [skip ci]"
             git push
           else
