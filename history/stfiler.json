@@ -22,5 +22,13 @@
     "type": "chapel",
     "image": null,
     "recycled": false
+  },
+  {
+    "id": "stf-02",
+    "postedAt": "2026-12-17T01:00:57.168Z",
+    "theme": "venue",
+    "type": "venue",
+    "image": "venue/venue-03.jpg",
+    "recycled": false
   }
 ]
