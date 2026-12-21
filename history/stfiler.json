@@ -30,5 +30,13 @@
     "type": "venue",
     "image": "venue/venue-03.jpg",
     "recycled": false
+  },
+  {
+    "id": "stf-03",
+    "postedAt": "2026-12-21T01:00:59.496Z",
+    "theme": "food",
+    "type": "food",
+    "image": "food/food-03.jpg",
+    "recycled": false
   }
 ]
