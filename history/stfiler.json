@@ -38,5 +38,13 @@
     "type": "food",
     "image": "food/food-03.jpg",
     "recycled": false
+  },
+  {
+    "id": "stf-04",
+    "postedAt": "2026-12-24T01:01:02.069Z",
+    "theme": "dress",
+    "type": "dress",
+    "image": "dress/dress-02.jpg",
+    "recycled": false
   }
 ]
